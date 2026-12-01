@@ -45,12 +45,12 @@ is compared on its migration tooling (`drizzle-kit`) only, not its query builder
 | Docker image | Coming soon | None | ✅ [`halvardm/nessie`](https://hub.docker.com/r/halvardm/nessie) (unmaintained, last updated ~5 years ago) | None |
 | Executables | Coming soon | None | None | None |
 | Package manager | npm + coming soon via most common managers (HomeBrew, Snap, ...) | npm only | [deno.land/x](https://deno.land/x/nessie), [nest.land](https://nest.land/package/Nessie), not on npm or Homebrew | npm only |
-| Stars | 1 | 7 | 520 | 36179 |
-| Open issues | ✅ 1 (Renovate dashboard) | ✅ 0 | 1 | 1344 |
+| Stars | 1 | 8 | 518 | 36469 |
+| Open issues | ✅ 1 (Renovate dashboard) | ✅ 0 | 1 | 1421 |
 | Latest release | 2026-09-28 | 2025-05-17 | 2023-09-24 | ✅ 2026-10-08 |
-| Latest commit | ✅ 2026-10-26 | 2025-05-17 | 2026-10-09 | 2026-10-08 |
+| Latest commit | ✅ 2026-12-01 | 2025-05-17 | 2026-10-09 | 2026-11-13 |
 
-_Comparison stats last fetched: 2026-10-29_
+_Comparison stats last fetched: 2026-12-01_
 
 ## install
 
