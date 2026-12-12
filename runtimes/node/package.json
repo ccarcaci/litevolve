@@ -36,8 +36,8 @@
     "provenance": true
   },
   "devDependencies": {
-    "@changesets/cli": "3.1.0",
     "@types/node": "26.6.12",
+    "@changesets/cli": "3.2.0",
     "typescript": "7.0.2"
   }
 }
